@@ -1,0 +1,253 @@
+<!-- Create a website using HTML & CSS where you display some
+information about Computer Science, with images and links
+to YouTube and other articles. 
+
+Push it to GitHub and create a ReadMe file where you state
+the languages used in this project, author, date. Include
+additional links that helped you learn HTML and CSS,
+and some other references. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer sience</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+    <header>
+        
+        <nav class="navv">
+            <div class="leftnav">
+                <a class="navLink" href="">Home</a>
+                <a class="navLink" href="">Contact</a>
+                <a class="navLink" href="">About</a>
+                <a class="navLink" href="">Sign In</a>
+                <input class="sear" type="text" placeholder="Search..." >
+            </div>
+            <div class="rightnav">
+                <button id="darkToggle" class="btn" onclick="toggleDark()">🌙 </button>
+              <label for="lang"></label>
+            <select id="lang" class="box">
+                <option value="en">EN</option>
+                <option value="ar">AR</option>
+                <option value="fr">FR</option>
+            </select>
+
+            </div>
+        </nav>
+
+    </header>
+    <section>
+            <h1 class="text-4xl text-center text-blue-400 m-5">
+                Did you come to learn? You’re in the
+                right place.</h1>
+            <h2 class="text-2xl font-bold underline my-2 px-7 py-4">
+                What is Computer Science?</h2>
+            <div class=" flex flex-col md:flex-row items-center
+                     justify-center gap-8 p-7">
+                <p class=" leading-relaxed text-justify transform
+                        hover:bg-gray-200 transition duration-700 
+                        hover:scale-105 hover:shadow-lg  rounded-lg ">
+                    Computing is part of everything we do. Computing
+                    drives innovation in engineering, business,
+                    entertainment, education, and the sciences—and
+                    it provides solutions to complex, challenging
+                    problems of all kinds.
+                    Computer science is the study of computers and
+                    computational systems. It is a broad field which
+                    includes everything from the algorithms that make
+                    up software to how software interacts with hardware
+                    to how well software is developed and designed.
+                    Computer scientists use various mathematical
+                    algorithms, coding procedures, and their expert
+                    programming skills to study computer processes
+                    and develop new software and systems.
+                </p>
+                 <img src="pic/one.jpeg" alt="CS" width="400" height="500"> 
+
+            </div>
+            
+           
+            <a href="https://www.youtube.com/watch?v=j7iXyUdJTHE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex items-center gap-2 px-9 py-3 
+                       hover:bg-gray-200 hover:scale-95 
+                       hover:shadow-lg transition duration-500 
+                       rounded-lg">
+                    <span class="text-base font-normal">
+                        Definition computer sience
+                    </span>
+                    <span class="text-xl font-bold hover:text-blue-400 hover:underline">
+                        Watch on YouTube:
+                    </span> 
+                
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" 
+                        alt="YouTube"
+                        class="w-8 h-auto">
+
+                
+            </a>
+            <h2 class="text-2xl font-bold underline my-2 px-7 py-4">
+                The computer is made up of two main parts:
+                hardware and software</h2>
+            <img class="w-full h-auto" src="pic/S-H.png" alt="CS" > 
+            <div class="flex justify-center p-4 ">
+                <div class="mx-15 px-9">
+                    <h2 class="text-2xl font-bold underline my-2 px-7 py-4">What is hardware?</h2>
+                    <p>Hardware is the physical components<br>
+                        of a computer system that you can touch
+                        Examples of hardware include:
+                    </p>
+                    <ul class="list-disc bg-gray-200 font-bold  p-8">
+                        <li>CPU</li>
+                        <li>RAM</li>
+                        <li>Storage devices</li>
+                        <li>Keyboard</li>
+                        <li>Mouse</li>
+                    </ul>
+                    <a href="https://www.youtube.com/watch?v=HCdzduik1ZE"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-2 px-9 py-3 
+                            hover:bg-gray-200 hover:scale-95 
+                            hover:shadow-lg transition duration-500 
+                            rounded-lg">
+                            <span class="text-base font-normal">
+                                Introduction to Hardware
+                            </span>
+                            <span class="text-xl font-bold hover:text-blue-400 hover:underline">
+                                Watch on YouTube:
+                            </span> 
+                        
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" 
+                                alt="YouTube"
+                                class="w-8 h-auto">
+
+                        
+                    </a>
+
+                </div>
+                <div class="mx-20 px-9">
+                    <h2 class="text-2xl font-bold underline my-2 px-7 py-4">What is software?</h2>
+                    <p>Software is the programs that control the hardware,
+                        they live on <br>the computer system but cannot be
+                        physically touched
+                        Example of software include:
+                    </p>
+                    <ul class="list-disc bg-gray-200 font-bold  p-8">
+                        <li>Operating system</li>
+                        <li>Applications (apps)</li>
+                        <li>Utility software</li>
+                        <li>Programming languages</li>
+                        <li>Drivers</li>
+
+                    </ul>
+                    <a href="https://www.youtube.com/watch?v=Jhe_CnwKG-8&list=PL8Fh9xEtNNzdXl3n8VMFcZb6zzO4JkEXw"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-2 px-9 py-3 
+                            hover:bg-gray-200 hover:scale-95 
+                            hover:shadow-lg transition duration-500 
+                            rounded-lg">
+                        <span class="text-base font-normal">
+                                Introduction to Software
+                        </span>
+                        <span class="text-xl font-bold hover:text-blue-400 hover:underline">
+                            Watch on YouTube:
+                        </span> 
+                        
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" 
+                            alt="YouTube"
+                            class="w-8 h-auto">
+
+                        
+                    </a>
+
+                </div>
+                     
+            </div>
+            <div>
+                    <h2 class="text-2xl font-bold underline my-2 px-7 py-4">
+                        What are computer languages
+                    </h2>
+                    <p class=" leading-relaxed text-justify transform
+                        hover:bg-gray-200 transition duration-700 
+                        hover:scale-95 hover:shadow-lg  rounded-lg px-9 ">
+                        Programming languages are the foundation of software development,
+                        allowing developers to create applications, websites, and 
+                        systems through computer-understandable instructions.
+                        They use a formal syntax and rules to write code that is translated
+                        into machine language for execution by the computer.
+                        Programming languages bridge human logic and machine execution,
+                        providing a structured way to solve problems.
+                        Different languages serve different purposes — for example, Python
+                        is beginner-friendly and versatile, while C++ is used for high-performance
+                        tasks like game development.
+                    </p>
+
+                    <div class="flex items-center gap-2 px-9 py-3 mt-6 justify-center rounded-lg">
+                        <a href="https://www.youtube.com/@ElzeroWebSchool"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-2 transition duration-500
+                                hover:bg-gray-200 hover:scale-95 hover:shadow-lg rounded-lg px-4 py-2">
+                        
+                            <span class="text-base font-bold">
+                                To learn any language, come to this channel
+                            </span>
+
+                            <span class="text-xl font-bold hover:text-blue-400 hover:underline">
+                                Watch on YouTube:
+                            </span> 
+
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" 
+                                alt="YouTube"
+                                class="w-8 h-auto">
+                        </a>
+                    </div>
+                    <div class="flex items-center gap-2 mt-6 justify-center">
+                        <a href="https://www.w3schools.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="flex items-center gap-2 px-4 py-2 rounded-lg 
+                                hover:bg-gray-200 hover:scale-95 hover:shadow-lg 
+                                transition duration-500">
+
+                            <span class="text-base font-bold p-4 text-center">
+                                To read any language, come to this site
+                            </span>
+
+                            <span class="text-xl font-bold hover:text-blue-400 hover:underline">
+                                Click Me
+                            </span>
+                        </a>
+                    </div>
+
+            </div>
+    </section>
+    <footer class="flex items-center mt-6 justify-around bg-gray-200 font-1.3em">
+        <p>Creat by: Hassan Hassan<br>
+        <a href="mailto:hege@example.com">hassan20.hassan97@gmail.com</a></p>
+        <span>+961 70000000</span>
+    </footer>
+    <script>
+        const toggleBtn = document.getElementById('darkToggle');
+
+        function toggleDark() {
+        document.body.classList.toggle('dark');
+
+
+        if(document.body.classList.contains('dark')){
+            toggleBtn.textContent = '☀️';
+        } else {
+            toggleBtn.textContent = '🌙';
+            }
+        }
+</script>
+</body>
+</html>

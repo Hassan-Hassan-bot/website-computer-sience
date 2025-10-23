@@ -1,0 +1,102 @@
+        body{
+            margin: 0px;
+            padding: 0px;
+            transition: background-color 0.5s ease, color 0.5s ease;
+        }
+        .navv{
+            display: flex;
+            text-align: right;
+            text-decoration: none;
+            background-color: #89CFF0;
+            border: 1px solid #b0b0b0;
+            border-radius: 15px;
+            padding: 5px;
+            position: sticky;
+            top: 0;
+            justify-content:space-between;
+            align-items: center;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            opacity: 0.9;
+     
+
+        }
+        .navLink {
+            text-decoration: none;
+            color: black;
+            font-size: 1.3em;
+            padding: 5px;
+            display: inline-block;
+            opacity: 0.9;
+            transition: all 0.7s;
+        }
+        .navLink:hover{
+            background-color: #b0b0b0;
+            border-radius: 15px;
+        }
+        .sear{
+            border-radius: 15px;
+            padding: 5px;
+            border: 1px solid #b0b0b0;
+        }
+        .btn{
+            padding: 6px 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: #f0f0f0;
+            transition: background 0.5s, color 0.5s;
+
+        }
+        .btn:hover{
+            background-color: #b0b0b0;
+            border-radius: 15px;
+        }
+          body.dark {
+            background-color: #121212;
+            color: white;
+        }
+         body.dark .navv {
+            background-color: #333;
+            color: white;
+        }
+        body.dark .navv a {
+            color: white;
+        }
+        body ,.navv,.navv a,.btn{
+            transition: background 0.5s, color 0.5s;
+        }
+        .box{
+            padding: 6px 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        body.dark .box {
+            background-color: #444;
+            color: white;
+            border-color: #666;
+        }
+        body.dark .sear {
+            background-color: #444;
+            color: white;
+            border-color: #666;
+        }
+        .rightnav{
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        .sear::placeholder {
+            color: gray;
+        }
+
+        body.dark .sear::placeholder {
+            color: #ccc;
+        }
+        body.dark footer {
+            background-color: #222; 
+            color: white;    
+        }
+        body.dark footer a {
+            color: #1e90ff; 
+        }
